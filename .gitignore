@@ -1,0 +1,48 @@
+# Obsidian — 개인 UI 상태 (vault 마다 다름)
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/graph.json
+
+# Obsidian — 플러그인 개인 설정 (API key 들어갈 수 있음)
+.obsidian/plugins/*/data.json
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 에디터
+.vscode/
+.idea/
+
+# 임시 파일
+*.swp
+*.swo
+*~
+
+# === 데이터 폴더는 비워둠 (템플릿 repo 용) ===
+# 실제 사용 시 이 섹션 주석 처리 또는 삭제
+01 Inbox/*
+!01 Inbox/.gitkeep
+
+10 Source/*
+!10 Source/.gitkeep
+
+30 Wiki/Concept/*
+!30 Wiki/Concept/.gitkeep
+!30 Wiki/Concept/_example*.md
+
+30 Wiki/Entity/*
+!30 Wiki/Entity/.gitkeep
+
+30 Wiki/Fact/*
+!30 Wiki/Fact/.gitkeep
+
+30 Wiki/Analysis/*
+!30 Wiki/Analysis/.gitkeep
+
+30 Wiki/Decision/*
+!30 Wiki/Decision/.gitkeep
+
+50 Outputs/*
+!50 Outputs/.gitkeep
