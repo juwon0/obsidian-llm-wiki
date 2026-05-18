@@ -3,6 +3,10 @@
 > AI 가 너의 두 번째 뇌가 되는 Obsidian Vault 템플릿
 > *Obsidian Vault template where AI becomes your second brain*
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Template](https://img.shields.io/badge/GitHub-Template-2ea44f?logo=github)](https://github.com/juwon0/obsidian-llm-wiki/generate)
+[![Stars](https://img.shields.io/github/stars/juwon0/obsidian-llm-wiki?style=social)](https://github.com/juwon0/obsidian-llm-wiki/stargazers)
+
 [English](#english) · [한국어](#한국어)
 
 ---
