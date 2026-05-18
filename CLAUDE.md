@@ -32,12 +32,18 @@
 - **금지**: `Co-Authored-By: Claude`, `🤖 Generated with Claude Code`, Claude 관련 언급 일체
 - PR 설명도 동일 규칙
 
-## 5. 템플릿 정합성
+## 5. 템플릿 정합성 — 실 vault 물리 분리 (강제)
 
-이 repo 는 **빈 템플릿 vault** — 실데이터 커밋 금지:
+이 repo 는 **빈 공개 템플릿 vault** — 실데이터 일체 금지.
+
+**강제 규칙:**
+- 실제 vault 는 **별도 디렉터리**에 위치 (권장: `~/Desktop/Kdl/Vault/personal/`)
+- 이 repo 루트 내 회사·개인 데이터 폴더 생성 금지 — gitignore 만으로 격리 시도 금지 (실수 1회 = public 영구 노출)
+- 이 repo 루트에 `vault-real/`, `_private/`, `private/`, `personal/` 같은 데이터 폴더 만들지 말 것
 - `01 Inbox/`, `10 Source/`, `50 Outputs/` → `.gitkeep` 외 비우기
 - `30 Wiki/Concept/_example-llm-wiki.md` 만 예시로 유지 (다른 예시 추가 금지)
-- 실제 vault 는 별도 repo/디렉터리
+
+**근거:** Obsidian/MCP/sync 가 git 무관 → gitignore 가 약한 방어선. 물리 분리만이 안전.
 
 ## 6. 금지 파일
 
@@ -46,6 +52,7 @@
 - `.trash/`, `.DS_Store`
 - `HANDOFF.md` (개인 메모, `.gitignore` 처리됨)
 - 회사 (KoreaDeep) 관련 데이터·문서 — 이 repo 는 개인 프로젝트
+- Jira·Confluence·Slack·내부 GitHub 등에서 가져온 본문·코멘트·티켓 — 무조건 별도 vault (`~/Desktop/Kdl/Vault/personal/`) 로만
 
 ## 7. 라이선스
 
