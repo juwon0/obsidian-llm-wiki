@@ -39,12 +39,12 @@ updated: 2026-05-18
 | 폴더 | 정의 | 예시 |
 |---|---|---|
 | `Concept/` | 추상 개념·용어·방법론 | "OCR", "RAG", "Soft Delete" |
-| `Entity/` | 고유명사 — 인물·회사·제품·시스템 | "KoreaDeep", "Paddle", "DeepFlow KIE" |
-| `Fact/` | 검증 가능한 단일 사실·수치·이벤트 | "BMT 환경은 2026-05-14 AWS 전환" |
+| `Entity/` | 고유명사 — 인물·회사·제품·시스템 | "Acme", "Stripe", "PostgreSQL" |
+| `Fact/` | 검증 가능한 단일 사실·수치·이벤트 | "스테이징 서버는 2025-01-10 에 이전 완료" |
 | `Analysis/` | 해석·비교·전망 (의견 포함) | "왜 EC2 단일 인스턴스가 적합한가" |
-| `Decision/` | 결정·합의·ADR | "MTU 1500 강제 적용 (2026-05-15)" |
+| `Decision/` | 결정·합의·ADR | "API 응답 형식을 v2 로 통일 (2025-01-15)" |
 
-같은 주제를 여러 종류로 쪼개야 할 수 있다. 예: "Paddle" 은 Entity, "Paddle 도입 결정" 은 Decision.
+같은 주제를 여러 종류로 쪼개야 할 수 있다. 예: "Stripe" 는 Entity, "Stripe 도입 결정" 은 Decision.
 
 ---
 
